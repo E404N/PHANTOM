@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 180" width="1100" height="180" role="img" aria-labelledby="pw-title pw-desc">
+  <title id="pw-title">PHANTOM Investigation Workflow</title>
+  <desc id="pw-desc">Five-step defensive analysis workflow from ingestion through evidence reporting.</desc>
+  <rect width="1100" height="180" rx="12" fill="#090B0E" stroke="#222933" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#E6EDF3" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="600">Investigation Pipeline</text>
+  <g font-family="DM Sans, sans-serif">
+    <rect x="36" y="60" width="184" height="90" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="54" y="88" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">1 · INGEST</text>
+    <text x="54" y="112" fill="#E6EDF3" font-size="13" font-weight="600">Validate &amp; Guard</text>
+    <text x="54" y="132" fill="#8B949E" font-size="11">SSRF &amp; schema checks</text>
+
+    <line x1="220" y1="105" x2="246" y2="105" stroke="#22C55E" stroke-width="2"/>
+    <rect x="246" y="60" width="184" height="90" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="264" y="88" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">2 · NORMALIZE</text>
+    <text x="264" y="112" fill="#E6EDF3" font-size="13" font-weight="600">Extract Features</text>
+    <text x="264" y="132" fill="#8B949E" font-size="11">DNS, TLS, logs, hashes</text>
+
+    <line x1="430" y1="105" x2="456" y2="105" stroke="#22C55E" stroke-width="2"/>
+    <rect x="456" y="60" width="184" height="90" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="474" y="88" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">3 · ANALYZE</text>
+    <text x="474" y="112" fill="#E6EDF3" font-size="13" font-weight="600">Score &amp; Explain</text>
+    <text x="474" y="132" fill="#8B949E" font-size="11">ML anomaly &amp; heuristics</text>
+
+    <line x1="640" y1="105" x2="666" y2="105" stroke="#06B6D4" stroke-width="2"/>
+    <rect x="666" y="60" width="184" height="90" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="684" y="88" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">4 · CORRELATE</text>
+    <text x="684" y="112" fill="#E6EDF3" font-size="13" font-weight="600">Map Relationships</text>
+    <text x="684" y="132" fill="#8B949E" font-size="11">GraphX centrality</text>
+
+    <line x1="850" y1="105" x2="876" y2="105" stroke="#22C55E" stroke-width="2"/>
+    <rect x="876" y="60" width="188" height="90" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="894" y="88" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">5 · REPORT</text>
+    <text x="894" y="112" fill="#E6EDF3" font-size="13" font-weight="600">Export Evidence</text>
+    <text x="894" y="132" fill="#8B949E" font-size="11">JSON, CSV, STIX, PDF</text>
+  </g>
+</svg>

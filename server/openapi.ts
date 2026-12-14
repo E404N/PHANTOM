@@ -1,0 +1,62 @@
+export const openApiSpec = {
+  openapi: '3.1.0',
+  info: {
+    title: 'PHANTOM Security Intelligence API',
+    version: '1.0.0-rc.1',
+    description:
+      'Versioned REST API for PHANTOM by E404N (https://github.com/E404N/PHANTOM). Provides defensive indicator inspection, explainable anomaly scoring, log ingestion, graph centrality analytics, IOC/STIX 2.1 management, safe forensic metadata inspection, observability, and reporting.',
+    license: { name: 'MIT' },
+  },
+  servers: [{ url: '/api/v1', description: 'Primary API v1' }],
+  components: {
+    securitySchemes: {
+      bearerAuth: {
+        type: 'http',
+        scheme: 'bearer',
+        bearerFormat: 'HMAC-SHA256',
+      },
+    },
+  },
+  security: [{ bearerAuth: [] }],
+  paths: {
+    '/health': { get: { summary: 'Public service health check', security: [], responses: { '200': { description: 'Healthy' } } } },
+    '/health/live': { get: { summary: 'Liveness probe', security: [], responses: { '200': { description: 'Live' } } } },
+    '/health/ready': { get: { summary: 'Readiness probe verifying datastore access', security: [], responses: { '200': { description: 'Ready' } } } },
+    '/metrics': { get: { summary: 'Prometheus-compatible runtime metrics', responses: { '200': { description: 'Metrics text' } } } },
+    '/auth/status': { get: { summary: 'Authentication bootstrap status', security: [], responses: { '200': { description: 'Setup status' } } } },
+    '/auth/setup': { post: { summary: 'One-time first-run admin password claim', security: [], responses: { '201': { description: 'Admin created' } } } },
+    '/auth/login': { post: { summary: 'Authenticate and receive Bearer token', security: [], responses: { '200': { description: 'Session issued' } } } },
+    '/auth/me': { get: { summary: 'Get authenticated user profile', responses: { '200': { description: 'User profile' } } } },
+    '/dashboard/overview': { get: { summary: 'Live dashboard summary and trends', responses: { '200': { description: 'Dashboard metrics' } } } },
+    '/sentinel/analyze': { post: { summary: 'Analyze URL, domain, or IP with SSRF protections', responses: { '201': { description: 'Analysis record' } } } },
+    '/sentinel/history': { get: { summary: 'List Sentinel analysis history', responses: { '200': { description: 'Analysis list' } } } },
+    '/neuralcore/models': { get: { summary: 'List NeuralCore models and evaluation metrics', responses: { '200': { description: 'Model registry' } } } },
+    '/neuralcore/train': { post: { summary: 'Train a new deterministic baseline model version', responses: { '201': { description: 'Model trained' } } } },
+    '/neuralcore/infer': { post: { summary: 'Score an indicator with feature attribution', responses: { '200': { description: 'Inference result' } } } },
+    '/logs': { get: { summary: 'Query and aggregate normalized log events', responses: { '200': { description: 'Log query result' } } } },
+    '/logs/ingest': { post: { summary: 'Ingest and parse raw multi-format log lines', responses: { '201': { description: 'Ingested events' } } } },
+    '/graphx': { get: { summary: 'Compute centrality metrics and connected components', responses: { '200': { description: 'Graph analytics' } } } },
+    '/graphx/relationships': { post: { summary: 'Create an indicator relationship edge', responses: { '201': { description: 'Relationship created' } } } },
+    '/indicators': {
+      get: { summary: 'List indicators with search and filtering', responses: { '200': { description: 'Indicator list' } } },
+      post: { summary: 'Create or deduplicate an indicator', responses: { '201': { description: 'Indicator saved' } } },
+    },
+    '/indicators/stix': { get: { summary: 'Export indicators and relationships as STIX 2.1 Bundle', responses: { '200': { description: 'STIX 2.1 JSON' } } } },
+    '/forensic': { get: { summary: 'List forensic evidence records', responses: { '200': { description: 'Forensic records' } } } },
+    '/forensic/inspect': { post: { summary: 'Safely inspect uploaded file metadata & hashes', responses: { '201': { description: 'Evidence record' } } } },
+    '/monitor': { get: { summary: 'Runtime health, memory, latency, and queue telemetry', responses: { '200': { description: 'Operational telemetry' } } } },
+    '/reports': {
+      get: { summary: 'List generated reports', responses: { '200': { description: 'Reports list' } } },
+      post: { summary: 'Generate a JSON, CSV, or printable HTML report', responses: { '201': { description: 'Report generated' } } },
+    },
+    '/reports/export': { get: { summary: 'Download report artifact in JSON, CSV, or HTML', responses: { '200': { description: 'Report payload' } } } },
+    '/tasks': { get: { summary: 'List background task executions', responses: { '200': { description: 'Task history' } } } },
+    '/audit': { get: { summary: 'List security audit events', responses: { '200': { description: 'Audit log' } } } },
+    '/settings': {
+      get: { summary: 'Read platform settings', responses: { '200': { description: 'Settings' } } },
+      patch: { summary: 'Update platform settings (admin)', responses: { '200': { description: 'Updated settings' } } },
+    },
+    '/sample-data/load': { post: { summary: 'Load explicitly labeled sample dataset', responses: { '200': { description: 'Sample loaded' } } } },
+    '/sample-data/clear': { post: { summary: 'Remove sample dataset records', responses: { '200': { description: 'Sample cleared' } } } },
+  },
+};

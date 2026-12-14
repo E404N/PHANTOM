@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-labelledby="pm-title pm-desc">
+  <title id="pm-title">PHANTOM Modules Overview</title>
+  <desc id="pm-desc">Grid showing the eight independent security and intelligence modules inside PHANTOM.</desc>
+  <rect width="1100" height="320" rx="12" fill="#090B0E" stroke="#222933" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#E6EDF3" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="600">Core Intelligence Modules</text>
+  <g font-family="DM Sans, sans-serif">
+    <rect x="36" y="68" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="54" y="96" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">01</text>
+    <text x="54" y="120" fill="#E6EDF3" font-size="15" font-weight="600">Sentinel</text>
+    <text x="54" y="142" fill="#8B949E" font-size="12">URL, DNS, TLS &amp; IP analysis</text>
+
+    <rect x="298" y="68" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="316" y="96" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">02</text>
+    <text x="316" y="120" fill="#E6EDF3" font-size="15" font-weight="600">NeuralCore</text>
+    <text x="316" y="142" fill="#8B949E" font-size="12">Anomaly scoring &amp; metrics</text>
+
+    <rect x="560" y="68" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="578" y="96" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">03</text>
+    <text x="578" y="120" fill="#E6EDF3" font-size="15" font-weight="600">LogHunter</text>
+    <text x="578" y="142" fill="#8B949E" font-size="12">Structured parsing &amp; detection</text>
+
+    <rect x="822" y="68" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="840" y="96" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">04</text>
+    <text x="840" y="120" fill="#E6EDF3" font-size="15" font-weight="600">GraphX</text>
+    <text x="840" y="142" fill="#8B949E" font-size="12">Centrality &amp; link correlation</text>
+
+    <rect x="36" y="190" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="54" y="218" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">05</text>
+    <text x="54" y="242" fill="#E6EDF3" font-size="15" font-weight="600">Intel</text>
+    <text x="54" y="264" fill="#8B949E" font-size="12">IOC lifecycle &amp; STIX 2.1 export</text>
+
+    <rect x="298" y="190" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="316" y="218" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">06</text>
+    <text x="316" y="242" fill="#E6EDF3" font-size="15" font-weight="600">Forensic</text>
+    <text x="316" y="264" fill="#8B949E" font-size="12">Hashes, entropy &amp; custody log</text>
+
+    <rect x="560" y="190" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="578" y="218" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="11">07</text>
+    <text x="578" y="242" fill="#E6EDF3" font-size="15" font-weight="600">Monitor</text>
+    <text x="578" y="264" fill="#8B949E" font-size="12">Runtime health &amp; latency</text>
+
+    <rect x="822" y="190" width="242" height="104" rx="8" fill="#11151B" stroke="#222933"/>
+    <text x="840" y="218" fill="#22C55E" font-family="JetBrains Mono, monospace" font-size="11">08</text>
+    <text x="840" y="242" fill="#E6EDF3" font-size="15" font-weight="600">Reporting</text>
+    <text x="840" y="264" fill="#8B949E" font-size="12">JSON, CSV &amp; printable PDF</text>
+  </g>
+</svg>

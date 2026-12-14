@@ -1,0 +1,6 @@
+{
+  "name": "PHANTOM",
+  "description": "Enterprise-grade open-source security intelligence and data analysis platform by Error404NotFound!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

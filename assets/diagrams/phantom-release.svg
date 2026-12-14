@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 180" width="1100" height="180" role="img" aria-labelledby="pr-title pr-desc">
+  <title id="pr-title">PHANTOM Release Roadmap</title>
+  <desc id="pr-desc">Semantic versioning roadmap from v0.1.0 Foundation through v1.0.0 Stable Release.</desc>
+  <rect width="1100" height="180" rx="12" fill="#090B0E" stroke="#222933" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#E6EDF3" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="600">Release Roadmap (Semantic Versioning)</text>
+  <line x1="76" y1="92" x2="1024" y2="92" stroke="#222933" stroke-width="3"/>
+  <line x1="76" y1="92" x2="265" y2="92" stroke="#22C55E" stroke-width="3"/>
+  <g font-family="JetBrains Mono, monospace" font-size="12">
+    <circle cx="76" cy="92" r="8" fill="#22C55E"/>
+    <text x="52" y="124" fill="#22C55E">v0.1.0</text>
+    <text x="36" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Foundation</text>
+
+    <circle cx="265" cy="92" r="8" fill="#22C55E"/>
+    <text x="241" y="124" fill="#22C55E">v0.2.0</text>
+    <text x="225" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Intelligence</text>
+
+    <circle cx="455" cy="92" r="7" fill="#090B0E" stroke="#06B6D4" stroke-width="2.5"/>
+    <text x="431" y="124" fill="#06B6D4">v0.3.0</text>
+    <text x="419" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Analytics</text>
+
+    <circle cx="645" cy="92" r="7" fill="#090B0E" stroke="#3B4758" stroke-width="2"/>
+    <text x="621" y="124" fill="#8B949E">v0.4.0</text>
+    <text x="605" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Graph Intel</text>
+
+    <circle cx="835" cy="92" r="7" fill="#090B0E" stroke="#3B4758" stroke-width="2"/>
+    <text x="811" y="124" fill="#8B949E">v0.5.0</text>
+    <text x="802" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Forensics</text>
+
+    <circle cx="1024" cy="92" r="7" fill="#090B0E" stroke="#3B4758" stroke-width="2"/>
+    <text x="1000" y="124" fill="#8B949E">v1.0.0</text>
+    <text x="988" y="146" fill="#8B949E" font-family="DM Sans, sans-serif" font-size="11">Stable Release</text>
+  </g>
+</svg>

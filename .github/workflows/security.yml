@@ -1,0 +1,35 @@
+name: Security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run security regression test suite
+        run: npm install --no-audit --no-fund && node --import tsx --test tests/security.test.ts
+
+      - name: Run dependency audit (non-blocking if no lockfile)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm audit --audit-level=high
+          elif [ -f bun.lock ]; then
+            echo "bun.lock present; install bun in CI to run bun audit."
+          fi

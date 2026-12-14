@@ -1,0 +1,45 @@
+services:
+  phantom:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ghcr.io/e404n/phantom:1.0.0
+    container_name: phantom
+    restart: unless-stopped
+    ports:
+      - "${PHANTOM_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      PHANTOM_ADMIN_PASSWORD: "${PHANTOM_ADMIN_PASSWORD:-}"
+      SESSION_SECRET: "${SESSION_SECRET:-}"
+    volumes:
+      - phantom_data:/app/data
+    read_only: false
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/v1/health/live"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  postgres:
+    image: postgres:17-alpine
+    profiles: ["postgres"]
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: "${POSTGRES_DB:-phantom}"
+      POSTGRES_USER: "${POSTGRES_USER:-phantom}"
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+    volumes:
+      - phantom_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-phantom}"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  phantom_data:
+  phantom_pg:

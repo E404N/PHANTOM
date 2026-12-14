@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="phantom-logo-title phantom-logo-desc">
+  <title id="phantom-logo-title">PHANTOM Logo</title>
+  <desc id="phantom-logo-desc">Minimal geometric shield and signal aperture mark for PHANTOM by Error404NotFound!</desc>
+  <defs>
+    <linearGradient id="pl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11151B"/>
+      <stop offset="100%" stop-color="#090B0E"/>
+    </linearGradient>
+    <linearGradient id="pl-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="url(#pl-bg)" stroke="#222933" stroke-width="2"/>
+  <path d="M64 20 L100 35 V62 C100 84 84 101 64 109 C44 101 28 84 28 62 V35 Z" fill="none" stroke="url(#pl-accent)" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M64 34 L88 44 V62 C88 77 77 89 64 95 C51 89 40 77 40 62 V44 Z" fill="#11151B" stroke="#222933" stroke-width="1.5"/>
+  <path d="M51 64 H77" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M64 49 V79" stroke="#06B6D4" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="6" fill="#090B0E" stroke="#22C55E" stroke-width="2.5"/>
+</svg>
